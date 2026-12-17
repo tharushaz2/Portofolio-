@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Tharusha | Frontend Developer </title>
+<meta name="description" content="Portfolio of Tharusha — Frontend developer. modern web experiences.">
+<meta name="claude:search" content="Personal portfolio website for Tharusha, a Frontend developer. Cinematic dark-first landing page with a loading counter, a huge two-line kinetic name (solid first half, outlined second half) beside a cut-out portrait with a yellow tape strip, an interactive dot-grid canvas that follows the pointer, a rotating badge, then scroll sections for about, qualifications, skills and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090f">
+
+<!-- Set the theme before first paint so there is no flash (defaults to dark) -->
+<script>
+  try { document.documentElement.dataset.theme = localStorage.getItem('ts-theme') === 'light' ? 'light' : 'dark'; }
+  catch (e) { document.documentElement.dataset.theme = 'dark'; }
+</script>
+
+<!-- Fetch the above-the-fold portrait as early as possible -->
+<link rel="preload" as="image" href="photo.webp" type="image/webp" fetchpriority="high">
+
+<!-- Fonts: Anton for display headings, Manrope for body, JetBrains Mono for labels -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+<!-- All page styling lives in one stylesheet -->
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- React mounts the whole page inside this element -->
+<div id="root"></div>
+
+<!-- React 18 UMD builds from CDN (no build step required) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+
+<!-- App scripts, loaded in dependency order -->
+<script src="js/react-globals.js"></script>  <!-- h / useState / useEffect / useRef shorthands -->
+<script src="js/config.js"></script>         <!-- EDIT THIS: all site text and content -->
+<script src="js/hooks.js"></script>          <!-- useInView scroll-reveal hook -->
+<script src="js/components.js"></script>     <!-- Words, Row, Scr, Loader, Letters, SecHead, Reveal, Magnetic -->
+<script src="js/app.js"></script>            <!-- page layout, state and mount -->
+
+<!-- Scroll-progress bar (styled in css/styles.css) -->
+<div class="bar" id="bar"></div>
+</body>
+</html>
