@@ -51,7 +51,7 @@ var DATA = {
         note: "Top Performer."
     },
     ],
-  skills: ["HTML", "CSS", "React", "fxmanifest", "Lua", "NUI", "JavaScript"],
+  skills: ["HTML", "CSS", "React", "Lua", "NUI", "JavaScript"],
   contactTitle: "Let's Create Something Exceptional",
   email: "chethiyabandara1012@email.com",
   // Add any extra contact details below when you're ready.
