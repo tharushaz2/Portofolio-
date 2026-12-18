@@ -20,8 +20,8 @@ var DATA = {
   pitch: "I design and build custom NUI interfaces and FiveM resources that make servers feel fast, polished and alive.",
   info: [
     "Kurunegala, Sri Lanka",
-    "FiveM resources, NUI interfaces",
-    "Lua, HTML, CSS, JavaScript"
+    "UI/UX Designing, Next Level Web Experiance",
+    "HTML, CSS, JavaScript, React, Lua"
   ],
   tape: ["REACT", "HTML / CSS / JS", "FIVEM DEVELOPER", "CUSTOM NUI", "LUA"], // scrolling tape strip text
   statement: "Building *Modern* Web Experiences",
